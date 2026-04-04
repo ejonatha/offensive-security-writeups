@@ -30,4 +30,4 @@ Aqui estão as análises detalhadas, organizadas por categoria de vulnerabilidad
 * [Proxy Headers & Access Control Bypass](./Quebra_de_Controle_de_Acesso_e_Proxy/proxy-headers-access-bypass.md) - *Contorno de bloqueio de IP via X-Forwarded-For e reescrita de rotas com X-Original-URL.*
 
 ---
-*Construindo segurança desde a base. Conecte-se comigo no [LinkedIn](www.linkedin.com/in/erik-jonatha).*
+*Construindo segurança desde a base. Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/erik-jonatha).*
