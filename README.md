@@ -1,33 +1,46 @@
-# 🛡️ Web Security & AppSec Write-ups
+# Offensive Security Write-ups
 
-Bem-vindo ao meu repositório central de pesquisas e explorações em Segurança de Aplicações Web (AppSec). 
+Repositório central de estudos práticos, relatórios técnicos e provas de conceito em Segurança Ofensiva.
 
-Sou um estudante de Engenharia de Software com foco em entender a arquitetura web, protocolos de comunicação (HTTP/HTTPS) e a mecânica interna das vulnerabilidades. Acredito que a melhor defesa (Blue Team) nasce da compreensão profunda de como as aplicações são arquitetadas e de como as falhas lógicas são exploradas na prática.
+Sou estudante de Engenharia de Software (IFPB) com foco em entender a arquitetura de sistemas, protocolos de comunicação e a mecânica real das vulnerabilidades. Acredito que a defesa efetiva nasce da compreensão prática de como falhas lógicas e operacionais são encadeadas e, principalmente, de como mitigá-las na raiz, em código e arquitetura.
 
-Neste repositório, documento minhas provas de conceito (PoCs), engenharias reversas de falhas e, o mais importante, **como mitigar essas vulnerabilidades a nível de código e arquitetura de servidores**.
+Aqui documento minhas análises de ponta a ponta: do reconhecimento e modelagem de ameaças à exploração, pivoteamento, pós-exploração e recomendações de correção.
 
-## 🛠️ Stack & Foco de Estudo
-* **Análise de Protocolos:** HTTP, manipulação de Proxies e Cabeçalhos (XFF, Host, Referer).
-* **Segurança de APIs e Back-end:** Tratamento de erros, MIME Sniffing, validações de estado e sessão.
-* **Ferramentas:** Burp Suite, Python (Fuzzing/Automação), cURL.
+## Áreas de Estudo e Ferramentas
 
+* **Web & AppSec:** OWASP Top 10, manipulação de protocolos HTTP/APIs, bypass de filtros, controle de acesso e sessão.
+* **Reconhecimento e Infraestrutura:** OSINT, enumeração de superfície de ataque, Threat Modeling, exploração de serviços e pivoteamento de rede.
+* **Pós-Exploração e Ambientes Corporativos:** Escalação de privilégios (Linux/Windows), Active Directory e análise básica de aplicativos Android.
+* **Ferramentas Principais:** Burp Suite, Nmap, Metasploit Framework, ffuf, Python e cURL.
 
+## Estrutura do Repositório
 
-## 📂 Índice de Vulnerabilidades (Write-ups)
+### 1. Pacific Sec - Programa de Formação (2026)
 
-Aqui estão as análises detalhadas, organizadas por categoria de vulnerabilidade:
+Relatórios práticos desenvolvidos ao longo dos módulos de capacitação em segurança ofensiva, organizados seguindo o fluxo de um teste de intrusão:
 
-### 📍 Falsificação de Solicitação (CSRF)
-* [Bypassing Referer-based CSRF Defenses](./Falsificacao_de_Solicitacao_(CSRF)/bypassing-referer-validation.md) - *Bypass de validação via remoção de cabeçalho e injeção de domínios maliciosos.*
+| Módulo / Diretório | Alvo / Cenário | Principais Tópicos |
+| :--- | :--- | :--- |
+| [01-recon-threat-modeling-oceansec](./pacific-training/01-recon-threat-modeling-oceansec/) | OceanSec | OSINT, Google Dorks, vazamento de `.git`/PAT, forja de JWT, buckets S3, Terraform e modelagem de ameaças. |
+| [02-web-pentest-atrium](./pacific-training/02-web-pentest-atrium/) | Atrium (SaaS) | SQL Injection em `ORDER BY` (SQLite), XSS com bypass de sanitização via entidades HTML e SSRF com bypass duplo de allowlist. |
+| [03-mobile-android](./pacific-training/03-mobile-android/) | Aplicação Android | Análise estática, engenharia reversa e exploração em ambiente mobile. |
+| [04-exploitation-pivoting-netdiag](./pacific-training/04-exploitation-pivoting-netdiag/) | Borda + Rede Interna | Shellshock (CVE-2014-6271), C2 via Meterpreter, pivoteamento SOCKS5, bypass de X-Forwarded-For e Command Injection. |
+| [05-post-exploitation-linux](./pacific-training/05-post-exploitation-linux/) | Ambiente Linux | Enumeração local e escalação de privilégios em sistemas Linux. |
+| [06-post-exploitation-windows](./pacific-training/06-post-exploitation-windows/) | Ambiente Windows | Enumeração local, coleta de credenciais e escalação de privilégios em Windows. |
+| [07-active-directory](./pacific-training/07-active-directory/) | Active Directory | Enumeração de domínio, movimentação lateral e abuso de permissões em AD. |
 
-### 📍 Injeção de Cabeçalho Host
-* [Password Reset Poisoning](./Injecao_de_Cabecalho_Host/password-reset-poisoning.md) - *Explorando a confiança cega no cabeçalho Host para assumir o controle de contas.*
+### 2. PortSwigger Web Security Academy
 
-### 📍 Manipulação de Headers HTTP
-* [O Perigo do MIME Sniffing e Vazamento de Stack Trace](./Manipulacao_de_Headers_HTTP/content-type-waf-bypass-info-disclosure.md) - *Como falhas no Content-Type permitem Bypass de WAF e Information Disclosure.*
+Write-ups focados em fundamentos de AppSec e mecânica de protocolos web, agrupados em [portswigger-labs](./portswigger-labs/):
 
-### 📍 Quebra de Controle de Acesso e Proxy
-* [Proxy Headers & Access Control Bypass](./Quebra_de_Controle_de_Acesso_e_Proxy/proxy-headers-access-bypass.md) - *Contorno de bloqueio de IP via X-Forwarded-For e reescrita de rotas com X-Original-URL.*
+* **Falsificação de Solicitação (CSRF):** Bypass de validação baseada em `Referer`.
+* **Injeção de Cabeçalho Host:** Password Reset Poisoning.
+* **Manipulação de Headers HTTP:** MIME Sniffing, bypass de WAF e vazamento de stack trace.
+* **Quebra de Controle de Acesso e Proxy:** Abuso de `X-Forwarded-For` e `X-Original-URL`.
+* **Information Disclosure:** Identificação e exploração de exposições de dados sensíveis.
 
----
-*Construindo segurança desde a base. Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/erik-jonatha).*
+## Aviso
+
+Todo o material publicado neste repositório tem finalidade estritamente educacional e foi produzido em ambientes controlados e autorizados.
+
+Contato via [LinkedIn](https://www.linkedin.com/in/erik-jonatha).
