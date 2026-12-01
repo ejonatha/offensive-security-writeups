@@ -53,19 +53,19 @@ Editores de texto e ferramentas de desenvolvimento costumam criar arquivos tempo
 O método TRACE irá ecoar nossa requisição e revelar como ela chega ao back-end, um erro de configuração que dará as informações necessárias para acessar o painel admin.
 #### PoC
 
-**Passo 1 — Identificar o header via TRACE**
+**Passo 1 - Identificar o header via TRACE**
 
 Enviei `TRACE /login HTTP/2` pelo Burp Repeater. O método `TRACE` ecoa na resposta o request exato recebido pelo servidor, incluindo headers adicionados por proxies intermediários. A resposta revelou o header `X-Custom-Ip-Authorization: 177.37.150.140` (meu IP externo), injetado automaticamente pelo proxy do front-end.
 
 <img src="./images/proxy-header.png">
 
-**Passo 2 — Tentar acessar /admin**
+**Passo 2 - Tentar acessar /admin**
 
 `GET /admin` retornou: _"Admin interface only available to local users"_. A restrição é por IP, verificada via o header `X-Custom-Ip-Authorization`.
 
 <img src="./images/admin.png">
 
-**Passo 3 — Bypass com loopback**
+**Passo 3 - Bypass com loopback**
 
 Sem conhecer a faixa de IP interna, testei o endereço de loopback. O proxy não sobrescreve valores já presentes no header, apenas injeta quando ausente. Enviei:
 
@@ -73,7 +73,7 @@ Sem conhecer a faixa de IP interna, testei o endereço de loopback. O proxy não
 
 Resposta: HTML do painel admin, incluindo os endpoints de gerenciamento de usuários.
 
-**Passo 4 — Deletar carlos**
+**Passo 4 - Deletar carlos**
 
 O HTML expôs o endpoint `/admin/delete?username=carlos`. Executei:
 
@@ -93,7 +93,7 @@ Dois problemas independentes se encadearam:
 
 ---
 
-### 5. Version Control History — Lab 5
+### Lab 5. Version Control History 
 
 **Objetivo do lab:** obter a senha do admin e deletar `carlos`.
 #### Hipótese
@@ -101,7 +101,7 @@ Dois problemas independentes se encadearam:
 Se o diretório `.git` estiver acessível via web, é possível baixar o repositório completo e inspecionar o histórico de commits em busca de segredos que foram commitados e depois removidos.
 #### PoC
 
-**Passo 1 — Verificar exposição do .git**
+**Passo 1 - Verificar exposição do .git**
 
 ```
 GET /.git/
@@ -109,7 +109,7 @@ GET /.git/
 
 O servidor retornou um directory listing com a estrutura interna do repositório Git.
 
-**Passo 2 — Baixar o repositório**
+**Passo 2 - Baixar o repositório**
 
 ```bash
 wget -r https://<lab>.web-security-academy.net/.git/
@@ -117,7 +117,7 @@ wget -r https://<lab>.web-security-academy.net/.git/
 
 O `wget` com `-r` faz download recursivo de todos os arquivos do diretório, reconstruindo a estrutura do repositório localmente.
 
-**Passo 3 — Inspecionar o histórico com tig**
+**Passo 3 - Inspecionar o histórico com tig**
 
 ```bash
 cd <lab>.web-security-academy.net
@@ -130,7 +130,7 @@ O histórico mostrou dois commits:
 
 A senha foi exposta no diff: o desenvolvedor removeu a credencial hardcoded e passou a usar variável de ambiente, mas o histórico do Git registra a versão anterior permanentemente.
 
-**Passo 4 — Usar a credencial**
+**Passo 4 - Usar a credencial**
 
 Login com `administrator:dqsliennzon2svv5nfaz` -> acesso ao painel admin -> `carlos` deletado.
 
@@ -143,7 +143,7 @@ Dois erros independentes:
 - O diretório `.git` foi deployado junto com a aplicação e o servidor o serve sem restrição
 - Uma credencial foi commitada diretamente no repositório e mesmo após removida do código, persiste no histórico
 
-## Blue Team — Mitigações por vetor
+## Blue Team - Mitigações por vetor
 
 | Vetor                | Mitigação                                                                                                                                 |
 | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
