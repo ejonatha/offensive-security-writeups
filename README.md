@@ -38,6 +38,7 @@ Write-ups focados em fundamentos de AppSec e mecânica de protocolos web, agrupa
 * **Manipulação de Headers HTTP:** MIME Sniffing, bypass de WAF e vazamento de stack trace.
 * **Quebra de Controle de Acesso e Proxy:** Abuso de `X-Forwarded-For` e `X-Original-URL`.
 * **Information Disclosure:** Identificação e exploração de exposições de dados sensíveis.
+* **Web LLM Attacks:** *Excessive Agency*, Command Injection em APIs/*tool calling*, *Indirect Prompt Injection* e *Insecure Output Handling* (XSS).
 
 ## Aviso
 

@@ -9,6 +9,7 @@ O foco de cada documento está em registrar a hipótese testada, as requisiçõe
 | `csrf` | `bypassing_referer_validation.md` | Bypass de proteção CSRF baseada em `Referer` por remoção do cabeçalho e validação fraca de string (2 labs) |
 | `information-disclosure` | `information_disclosure.md` | Módulo completo (5/5 labs): error messages, `phpinfo.php`, arquivos `.bak`, `TRACE` + `X-Custom-Ip-Authorization` e exposição de `/.git/` |
 | `injecao-de-cabecalho-host` | `password_reset_poisoning.md` | *Password Reset Poisoning* via injeção no cabeçalho `Host` levando a *Account Takeover* (1 lab) |
+| `llm-attacks` | `exploiting_LLM_APIs_with_excessive_agency.md`<br>`exploiting_vulnerabilities_in_LLM_APIs.md`<br>`indirect_prompt_injection.md`<br>`exploiting_insecure_output_handling_in_LLMs.md` | Módulo completo (4/4 labs): *Excessive Agency*, Command Injection via APIs/*tool calling*, *Indirect Prompt Injection* e *Insecure Output Handling* (XSS) |
 | `quebra-de-controle-de-acesso-e-proxy` | `proxy_headers_access_bypass.md` | Bypass de rate limiting com `X-Forwarded-For` e contorno de restrição em `/admin` via `X-Original-URL` (2 labs) |
 
 ---
