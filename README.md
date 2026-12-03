@@ -24,10 +24,10 @@ Relatórios práticos desenvolvidos ao longo dos módulos de capacitação em se
 | [01-recon-threat-modeling-oceansec](./pacific-training/01-recon-threat-modeling-oceansec/) | OceanSec | OSINT, Google Dorks, vazamento de `.git`/PAT, forja de JWT, buckets S3, Terraform e modelagem de ameaças. |
 | [02-web-pentest-atrium](./pacific-training/02-web-pentest-atrium/) | Atrium (SaaS) | SQL Injection em `ORDER BY` (SQLite), XSS com bypass de sanitização via entidades HTML e SSRF com bypass duplo de allowlist. |
 | [03-mobile-android](./pacific-training/03-mobile-android/) | Aplicação Android | Análise estática, engenharia reversa e exploração em ambiente mobile. |
-| [04-exploitation-pivoting-netdiag](./pacific-training/04-exploitation-pivoting-netdiag/) | Borda + Rede Interna | Shellshock (CVE-2014-6271), C2 via Meterpreter, pivoteamento SOCKS5, bypass de X-Forwarded-For e Command Injection. |
-| [05-post-exploitation-linux](./pacific-training/05-post-exploitation-linux/) | Ambiente Linux | Enumeração local e escalação de privilégios em sistemas Linux. |
-| [06-post-exploitation-windows](./pacific-training/06-post-exploitation-windows/) | Ambiente Windows | Enumeração local, coleta de credenciais e escalação de privilégios em Windows. |
-| [07-active-directory](./pacific-training/07-active-directory/) | Active Directory | Enumeração de domínio, movimentação lateral e abuso de permissões em AD. |
+| [04-exploitation-pivoting-netdiag](./pacific-training/README.md/) (em breve) | Borda + Rede Interna | Shellshock (CVE-2014-6271), C2 via Meterpreter, pivoteamento SOCKS5, bypass de X-Forwarded-For e Command Injection. |
+| [05-post-exploitation-linux](./pacific-training/README.md/) (em breve) | Ambiente Linux | Enumeração local e escalação de privilégios em sistemas Linux. |
+| [06-post-exploitation-windows](./pacific-training/README.md/) (em breve) | Ambiente Windows | Enumeração local, coleta de credenciais e escalação de privilégios em Windows. |
+| [07-active-directory](./pacific-training/README.md/) (em breve) | Active Directory | Enumeração de domínio, movimentação lateral e abuso de permissões em AD. |
 
 ### 2. PortSwigger Web Security Academy
 

@@ -9,10 +9,10 @@ O repositório reúne **apenas os módulos que contaram com atividades práticas
 | `01-recon-threat-modeling-oceansec` | Módulo 2 (Coleta de Informações) + Módulo 3 (Modelagem de Ameaças) | OSINT e threat modeling sobre a OceanSec, empresa fictícia do treinamento |
 | `02-web-pentest-atrium` | Módulo 5 (Pentest em Aplicações Web) | CTF da plataforma Atrium: SQL Injection, XSS e SSRF documentados em detalhe, mais o mapa das 23 flags |
 | `03-mobile-android` | Módulo 6 (Pentest em Aplicações Android) | Análise estática de aplicativos Android |
-| `04-exploitation-pivoting-netdiag` | Módulo 8 (Exploração) | NetDiag: Shellshock, Meterpreter e pivoting |
-| `05-post-exploitation-linux` | Módulo 9-10 (Pós-Exploração) | Elevação local de privilégio em Linux |
-| `06-post-exploitation-windows` | Módulo 9-10 (Pós-Exploração) | Elevação local de privilégio em Windows |
-| `07-active-directory` | Módulo 9-10 (Pós-Exploração) | Active Directory: enumeração, escalada, movimentação lateral e persistência |
+| `04-exploitation-pivoting-netdiag` (em breve publico) | Módulo 8 (Exploração) | NetDiag: Shellshock, Meterpreter e pivoting |
+| `05-post-exploitation-linux` (em breve publico) | Módulo 9-10 (Pós-Exploração) | Elevação local de privilégio em Linux |
+| `06-post-exploitation-windows` (em breve publico) | Módulo 9-10 (Pós-Exploração) | Elevação local de privilégio em Windows |
+| `07-active-directory` (em breve publico) | Módulo 9-10 (Pós-Exploração) | Active Directory: enumeração, escalada, movimentação lateral e persistência |
 
 Os módulos 1 (Introdução e Metodologia), 4 (Análise de Vulnerabilidades com Nuclei, Nessus e ZAP) e 7 (Engenharia Social) não têm pasta própria por terem sido majoritariamente teóricos ou não terem gerado um relatório de atividade prática customizada no mesmo formato dos demais.
 
