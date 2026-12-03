@@ -1,6 +1,6 @@
 # Indirect Prompt Injection
 
-**Nível:** Practitioner | **Categoria:** OWASP LLM01:2025 - Prompt Injection (variante indireta) | **Lab:** [PortSwigger Web Security Academy](https://portswigger.net/web-security/llm-attacks/lab-indirect-prompt-injection)
+**Nível:** Practitioner | **Categoria:** OWASP LLM01:2025 - Prompt Injection, variante indireta (mantém LLM01 na edição 2026) | **Lab:** [PortSwigger Web Security Academy](https://portswigger.net/web-security/llm-attacks/lab-indirect-prompt-injection)
 
 Mesmo assistente `Arti Ficial`, da Gin and Juice Shop. O objetivo é deletar a conta do usuário `carlos`, mas dessa vez sem ter acesso direto a ela.
 
