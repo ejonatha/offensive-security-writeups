@@ -6,10 +6,10 @@ O foco de cada documento está em registrar a hipótese testada, as requisiçõe
 
 | Pasta | Arquivo | Conteúdo documentado |
 |---|---|---|
-| `Falsificacao_de_Solicitacao_(CSRF)` | `bypassing-referer-validation.md` | Bypass de proteção CSRF baseada em `Referer` por remoção do cabeçalho e validação fraca de string (2 labs) |
-| `Information_Disclosure` | `information-disclosure.md` | Módulo completo (5/5 labs): error messages, `phpinfo.php`, arquivos `.bak`, `TRACE` + `X-Custom-Ip-Authorization` e exposição de `/.git/` |
-| `Injecao_de_Cabecalho_Host` | `password-reset-poisoning.md` | *Password Reset Poisoning* via injeção no cabeçalho `Host` levando a *Account Takeover* (1 lab) |
-| `Quebra_de_Controle_de_Acesso_e_Proxy` | `proxy-headers-access-bypass.md` | Bypass de rate limiting com `X-Forwarded-For` e contorno de restrição em `/admin` via `X-Original-URL` (2 labs) |
+| `csrf` | `bypassing_referer_validation.md` | Bypass de proteção CSRF baseada em `Referer` por remoção do cabeçalho e validação fraca de string (2 labs) |
+| `information-disclosure` | `information_disclosure.md` | Módulo completo (5/5 labs): error messages, `phpinfo.php`, arquivos `.bak`, `TRACE` + `X-Custom-Ip-Authorization` e exposição de `/.git/` |
+| `injecao-de-cabecalho-host` | `password_reset_poisoning.md` | *Password Reset Poisoning* via injeção no cabeçalho `Host` levando a *Account Takeover* (1 lab) |
+| `quebra-de-controle-de-acesso-e-proxy` | `proxy_headers_access_bypass.md` | Bypass de rate limiting com `X-Forwarded-For` e contorno de restrição em `/admin` via `X-Original-URL` (2 labs) |
 
 ---
 
