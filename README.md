@@ -25,8 +25,8 @@ Relatórios práticos desenvolvidos ao longo dos módulos de capacitação em se
 | [02-web-pentest-atrium](./pacific-training/02-web-pentest-atrium/) | Atrium (SaaS) | SQL Injection em `ORDER BY` (SQLite), XSS com bypass de sanitização via entidades HTML e SSRF com bypass duplo de allowlist. |
 | [03-mobile-android](./pacific-training/03-mobile-android/) | Aplicação Android | Análise estática, engenharia reversa e exploração em ambiente mobile. |
 | [04-exploitation-pivoting-netdiag](./pacific-training/04-exploitation-pivoting-netdiag/) | Borda + Rede Interna | Shellshock (CVE-2014-6271), C2 via Meterpreter, pivoteamento SOCKS5, bypass de X-Forwarded-For e Command Injection. |
-| 05-post-exploitation-linux (em breve) | Ambiente Linux | Enumeração local e escalação de privilégios em sistemas Linux. |
-| 06-post-exploitation-windows (em breve) | Ambiente Windows | Enumeração local, coleta de credenciais e escalação de privilégios em Windows. |
+| 05-orion-privesc-lab (em breve) | Ambiente Windows | Enumeração local, coleta de credenciais e escalação de privilégios em Windows. |
+| 06-atlas-privesc-lab | Ambiente Linux | Enumeração local e escalação de privilégios em sistemas Linux. |
 | 07-active-directory (em breve) | Active Directory | Enumeração de domínio, movimentação lateral e abuso de permissões em AD. |
 
 ### 2. PortSwigger Web Security Academy
