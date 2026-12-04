@@ -1,4 +1,4 @@
-# Módulo 1 - OSINT & Threat Modeling: OceanSec
+# Módulo 1 — OSINT & Threat Modeling: OceanSec
  
 Atividade prática do Processo de Capacitação e Seleção da Pacific (2026). O alvo, OceanSec, é uma empresa fictícia de cibersegurança criada para o treinamento. Escopo: `oceansec.com` e qualquer ativo público associado. Regra principal: nada de scanners automatizados de vulnerabilidade, só reconhecimento manual.
  
@@ -70,7 +70,7 @@ Três responderam com listagem pública habilitada. Os outros nomes que eu tinha
  
 Voltando aos comentários HTML que tinha guardado lá no início, sobraram dois subdomínios que eu ainda não tinha olhado: `api.oceansec.com` e `job-board.oceansec.com`. Foi aí que a investigação ficou séria.
  
-## Achado 2 - do comentário esquecido ao banco de RH inteiro
+## Achado 2 — do comentário esquecido ao banco de RH inteiro
  
 Esse foi o achado que mais me ensinou, porque nenhum passo isolado é grave, o problema é a soma.
  
@@ -116,7 +116,7 @@ Resposta: `200 OK`, com os 105 registros completos: nome, e-mail, telefone diret
  
 Isso é o único achado que levei até o fim, com prova concreta (HTTP 200 e dump de dados), não só indício.
  
-## Achado 3 - Terraform, CloudTrail e uma foto que fechou tudo
+## Achado 3 — Terraform, CloudTrail e uma foto que fechou tudo
  
 Os três buckets que respondiam anonimamente (`assets-oceansec`, `logs-oceansec`, `oceansec-media-corp`) guardavam, juntos, código Terraform, logs de CloudTrail/EDR e fotos de eventos corporativos. Separados, cada um desses itens é um vazamento médio. Juntos, viram prova de exploração ativa.
  
@@ -131,7 +131,7 @@ Isso sozinho já seria grave, mas eu não queria assumir que as chaves estavam a
  
 Três fontes independentes (código, log de uso e foto física) confirmando o mesmo dado.
  
-## Achado 4 - a reunião que não devia ter sido fotografada
+## Achado 4 — a reunião que não devia ter sido fotografada
  
 Dentro de `oceansec-media-corp/eventos/`, tinha fotos de happy hours e da convenção global. Um QR code na raiz da pasta apontava pra uma página de Notion com as senhas de Wi-Fi dos eventos de Miami e Rio, e também a senha da rede do escritório principal (`0c34nS3c0ff1c3@#!`).
  

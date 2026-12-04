@@ -1,4 +1,4 @@
-# Módulo 3 - Pentest em Aplicações Android: OceanSec
+# Módulo 6 — Pentest em Aplicações Android: OceanSec
  
 Atividade do processo seletivo da Pacific, valendo 100 pontos, sendo 24 de teoria e 76 de análise prática em cima do `oceansec.apk`. A regra principal: dava pra resolver tudo sem instalar o app, sem celular, sem emulador e sem root, só análise estática do pacote. As flags seguem o formato `PacSec{...}`.
  
@@ -25,7 +25,7 @@ Antes de entrar em qualquer lógica de negócio, vale saber onde cada coisa mora
  
 O `AndroidManifest.xml` de um APK compactado não abre como XML legível num editor de texto, ele é armazenado em formato XML binário e precisa de uma ferramenta que entenda esse formato (o apktool, no meu caso) antes de virar texto. `classes.dex` é o primeiro arquivo de bytecode do pacote.
  
-## Flag 1 - montando o vault certo (`VaultAssembler`)
+## Flag 1 — montando o vault certo (`VaultAssembler`)
  
 Na classe `com.oceansec.app.vault.VaultAssembler` existem dois métodos: `assemble()` e `legacyAssemble()`. O objetivo era descobrir qual dos dois realmente produz a flag válida.
  
@@ -104,7 +104,7 @@ A `DebugActivity` está exportada e responde ao esquema `oceansec://vault`. Seu 
  
 Mitigação proposta pra cada componente: `MainActivity` mantém `exported="true"` por ser launcher; `DebugActivity` vira `exported="false"` (não tem função legítima que exija abertura externa, e mesmo removendo o intent-filter, ainda precisa do `exported="false"` explícito, já que um intent-filter sozinho não força exportação a partir da API 31+); `SyncActivity` depende do produto, se o deep link HTTPS for intencional, continua `exported="true"`, senão vira `false` com o filtro removido; e o `FlagReceiver` deve ganhar uma permissão customizada via `android:permission`, mantendo `exported="true"` só pra quem tiver essa permissão, sem isso, qualquer app pode disparar o broadcast `com.oceansec.app.SYNC_RESULTS`.
  
-## Flag 2 - reproduzindo a requisição do servidor
+## Flag 2 — reproduzindo a requisição do servidor
  
 Com o JD-GUI aberto, a reconstrução da URL acontece na classe `com.oceansec.app.o.c`, método `g()`, que chama o método `h()` e as variáveis `F0`, `F1` e `F2`. Tanto `h()` quanto essas variáveis têm algo em comum: todos chamam um método `B`, passando um array de inteiros, dados ofuscados por XOR com o operando fixo `0x2A` (42 em decimal). Como XOR é simétrico, aplicar o mesmo operando de novo reverte a ofuscação. Recriei essa lógica numa classe à parte e, rodando, já obtive a URL completa:
  
@@ -132,7 +132,7 @@ A resposta do servidor devolveu a flag.
  
 **Flag:** `PacSec{7h3_t0k3n_0f_7h3_h0ur}`
  
-## Flag 3 - engenharia reversa da lib nativa
+## Flag 3 — engenharia reversa da lib nativa
  
 Essa flag pedia pra analisar `lib/x86_64/liboceansec.so` sem executar o aplicativo. Carregando a lib no Ghidra e localizando a função `oceansec_derive` (chamada pela JNI associada a `NativeBridge.getSecret()`) no Symbol Tree, o decompilador mostra que ela recebe um ponteiro de saída e itera 25 vezes sobre uma `vault_table` fixa, de 25 bytes, localizada no endereço `0x00102040`. Em cada posição, aplica duas operações XOR sequenciais: primeiro com um contador que começa em 3 e incrementa de 7 em 7 a cada iteração, depois com a constante `0x42`. No final, escreve um byte nulo terminador.
  
@@ -157,7 +157,7 @@ Rodando o script, a saída já é a flag.
  
 **Flag:** `PacSec{17'5_4_b17_h4rd3r}`
  
-## Flag 4 - abrindo o cofre AES
+## Flag 4 — abrindo o cofre AES
  
 A última etapa envolvia a classe `SecureStorage`. No JD-GUI, o método `reveal()` mostra que a string `VAULT_DATA` é decriptada com AES, modo ECB, padding PKCS5:
  
