@@ -23,7 +23,7 @@ Relatórios práticos desenvolvidos ao longo dos módulos de capacitação em se
 | :--- | :--- | :--- |
 | [01-recon-threat-modeling-oceansec](./pacific-training/01-recon-threat-modeling-oceansec/) | OceanSec | OSINT, Google Dorks, vazamento de `.git`/PAT, forja de JWT, buckets S3, Terraform e modelagem de ameaças. |
 | [02-web-pentest-atrium](./pacific-training/02-web-pentest-atrium/) | Atrium (SaaS) | SQL Injection em `ORDER BY` (SQLite), XSS com bypass de sanitização via entidades HTML e SSRF com bypass duplo de allowlist. |
-| [03-mobile-android](./pacific-training/03-mobile-android/) | Aplicação Android | Análise estática, engenharia reversa e exploração em ambiente mobile. |
+| [03-oceansec-apk-static-analysis](./pacific-training/03-oceansec-apk-static-analysis/) | Aplicação Android | Análise estática, engenharia reversa e exploração em ambiente mobile. |
 | [04-exploitation-pivoting-netdiag](./pacific-training/04-exploitation-pivoting-netdiag/) | Borda + Rede Interna | Shellshock (CVE-2014-6271), C2 via Meterpreter, pivoteamento SOCKS5, bypass de X-Forwarded-For e Command Injection. |
 | 05-orion-privesc-lab (em breve) | Ambiente Windows | Enumeração local, coleta de credenciais e escalação de privilégios em Windows. |
 | 06-atlas-privesc-lab | Ambiente Linux | Enumeração local e escalação de privilégios em sistemas Linux. |

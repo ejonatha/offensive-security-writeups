@@ -8,7 +8,7 @@ O repositório reúne **apenas os módulos que contaram com atividades práticas
 |---|---|---|
 | `01-recon-threat-modeling-oceansec` | Módulo 2 (Coleta de Informações) + Módulo 3 (Modelagem de Ameaças) | OSINT e threat modeling sobre a OceanSec, empresa fictícia do treinamento |
 | `02-web-pentest-atrium` | Módulo 5 (Pentest em Aplicações Web) | CTF da plataforma Atrium: SQL Injection, XSS e SSRF documentados em detalhe, mais o mapa das 23 flags |
-| `03-mobile-android` | Módulo 6 (Pentest em Aplicações Android) | Análise estática de aplicativos Android |
+| `03-oceansec-apk-static-analysis` | Módulo 6 (Pentest em Aplicações Android) | Análise estática de aplicativos Android |
 | `04-exploitation-pivoting-netdiag` (em breve publico) | Módulo 8 (Exploração) | NetDiag: Shellshock, Meterpreter e pivoting |
 | `05-orion-privesc-lab` (em breve publico) | Módulo 9-10 (Pós-Exploração) | Elevação local de privilégio em Windows |
 | `06-atlas-privesc-lab` (em breve publico) | Módulo 9-10 (Pós-Exploração) | Elevação local de privilégio em Linux |
