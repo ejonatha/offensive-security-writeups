@@ -12,7 +12,7 @@ O repositório reúne **apenas os módulos que contaram com atividades práticas
 | `04-exploitation-pivoting-netdiag` | Módulo 8 (Exploração) | NetDiag: Shellshock, Meterpreter e pivoting |
 | `05-orion-privesc-lab` | Módulo 9-10 (Pós-Exploração) | Elevação local de privilégio em Windows |
 | `06-atlas-privesc-lab` | Módulo 9-10 (Pós-Exploração) | Elevação local de privilégio em Linux |
-| `07-active-directory` (em breve publico) | Módulo 9-10 (Pós-Exploração) | Active Directory: enumeração, escalada, movimentação lateral e persistência |
+| `07-ad-domain-compromise-lab` | Módulo 9-10 (Pós-Exploração) | Active Directory: enumeração, escalada, movimentação lateral e persistência |
 
 Os módulos 1 (Introdução e Metodologia), 4 (Análise de Vulnerabilidades com Nuclei, Nessus e ZAP) e 7 (Engenharia Social) não têm pasta própria por terem sido majoritariamente teóricos ou não terem gerado um relatório de atividade prática customizada no mesmo formato dos demais.
 

@@ -27,7 +27,7 @@ Relatórios práticos desenvolvidos ao longo dos módulos de capacitação em se
 | [04-exploitation-pivoting-netdiag](./pacific-training/04-exploitation-pivoting-netdiag/) | Borda + Rede Interna | Shellshock (CVE-2014-6271), C2 via Meterpreter, pivoteamento SOCKS5, bypass de X-Forwarded-For e Command Injection. |
 | [05-orion-privesc-lab](./pacific-training/05-orion-privesc-lab/) | Ambiente Windows | Enumeração local, coleta de credenciais e escalação de privilégios em Windows. |
 | [06-atlas-privesc-lab](./pacific-training/06-atlas-privesc-lab/) | Ambiente Linux | Enumeração local e escalação de privilégios em sistemas Linux. |
-| 07-active-directory (em breve) | Active Directory | Enumeração de domínio, movimentação lateral e abuso de permissões em AD. |
+| [07-ad-domain-compromise-lab](./pacific-training/07-ad-domain-compromise-lab/) | Active Directory | Enumeração de domínio, movimentação lateral e abuso de permissões em AD. |
 
 ### 2. PortSwigger Web Security Academy
 
